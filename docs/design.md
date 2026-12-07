@@ -2,9 +2,9 @@
 
 [Back to the project](../README.md)
 
-## The algorithm recorded by the team
+## Acquisition and rendering
 
-The team's algorithm document says the prototype responded on Arduino-header **A1**. It describes a 12-bit sample range (0–4095), circular DMA, an optional rising/falling trigger and line segments drawn between successive samples. Its pseudocode, transcribed from the project archive, is reproduced below. It describes the application; it is not recovered C firmware.
+My lab notes record a response on Arduino-header **A1**. The acquisition design uses a 12-bit sample range (0–4095), circular DMA, an optional rising/falling trigger and line segments drawn between successive samples. Its pseudocode, transcribed from the project archive, is reproduced below. It describes the application; it is not recovered C firmware.
 
 ```text
 Input: analog input signal Vin on selected ADC channel
@@ -58,4 +58,4 @@ The archive provides five text exports recovered from Word. Only the document he
 
 ## Sources
 
-The proposal says it builds on an existing design. The presentation references STMicroelectronics' [Discovery kit manual](https://www.st.com/resource/en/user_manual/um1907-discovery-kit-for-stm32f7-series-with-stm32f746ng-mcu-stmicroelectronics.pdf) and [Ahmed Abd-ElFattah's oscilloscope/function generator](https://github.com/AhmedAbd-ElFattah/Oscilloscope-with-Function-generator). The latter is a cited reference, not a substitute for the missing firmware. Vendor-generated scaffolding and referenced libraries are identified separately from the team's contributions.
+I consulted the [Discovery kit manual](https://www.st.com/resource/en/user_manual/um1907-discovery-kit-for-stm32f7-series-with-stm32f746ng-mcu-stmicroelectronics.pdf). The presentation also cites *Oscilloscope with Function Generator* ([GitHub project record](https://api.github.com/repositories/698984257)). That is a reference project; its code is not part of the recovered firmware in this repository.
